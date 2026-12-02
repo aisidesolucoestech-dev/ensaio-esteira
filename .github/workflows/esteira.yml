@@ -6,4 +6,4 @@ jobs:
   teste:
     runs-on: ubuntu-latest
     steps:
-      - run: echo "teste do ensaio: ok"
+      - run: echo "teste do ensaio ok"
